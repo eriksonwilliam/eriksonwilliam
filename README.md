@@ -1,6 +1,6 @@
 # Erikson William
 
-**Senior Software Engineer · Backend & Applied AI**
+**Tech Lead / Solution Architect · Backend, Payments and Credit**
 
 [Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/eriksonwilliam/)
 
