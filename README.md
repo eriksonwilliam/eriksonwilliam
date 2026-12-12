@@ -2,7 +2,7 @@
 
 **Tech Lead / Solution Architect · Backend, Payments and Credit**
 
-[Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/eriksonwilliam/)
+[Português](README.pt-BR.md) · [Portfolio](https://eriksonwilliam.github.io/) · [LinkedIn](https://www.linkedin.com/in/eriksonwilliam/)
 
 I’m a software engineer based in Goiânia, Brazil, with 10+ years of experience in backend development, software architecture, and technical leadership across financial services, payments, and telecommunications.
 
@@ -20,12 +20,12 @@ These public reference projects explore architecture and implementation decision
 
 | Project | Engineering focus | Stack |
 |---|---|---|
-| [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) | Retrieval and generation pipeline with replaceable components, an offline mode, and adapters for local models | Python · FastAPI · Ollama |
-| [spring-boot-graalvm-native](https://github.com/eriksonwilliam/spring-boot-graalvm-native) | REST API with JVM execution and a native-image build option | Java · Spring Boot · GraalVM |
-| [quarkus-catalog](https://github.com/eriksonwilliam/quarkus-catalog) | Product catalog API exploring the Quarkus ecosystem | Java · Quarkus |
-| [reference-architecture-node](https://github.com/eriksonwilliam/reference-architecture-node) | Hexagonal architecture with explicit application and infrastructure boundaries | TypeScript · Node.js · Fastify |
-| [otel-observability](https://github.com/eriksonwilliam/otel-observability) | API instrumentation, traces, and operational metrics | Python · FastAPI · OpenTelemetry |
-| [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Order processing through events and broker adapters | Go · Kafka |
+| [revolving-credit-modulith](https://github.com/eriksonwilliam/revolving-credit-modulith) (v1.0) | Revolving credit core as a modular monolith: ledger, billing, interest, and payments, with architecture tests enforcing module boundaries | Java · Spring Boot · PostgreSQL |
+| [go-wallet-pix](https://github.com/eriksonwilliam/go-wallet-pix) | Wallet and Pix service with a double-entry ledger, idempotency, and a transactional outbox | Go · PostgreSQL |
+| [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) | RAG with hybrid retrieval, reranking, answer abstention, and PT/EN evaluation | Python · FastAPI |
+| [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Event-driven order processing with Kafka, a transactional outbox/inbox, replay, and a dead-letter queue | Go · Kafka |
+| [framework-benchmarks](https://github.com/eriksonwilliam/framework-benchmarks) | The same CRUD API across frameworks, measured for throughput, latency, and memory | Java · Go · Python · Node.js |
+| [mcp-credit-server](https://github.com/eriksonwilliam/mcp-credit-server) (in progress) | MCP server for credit tools with scoped permissions and human approval for sensitive actions | MCP |
 
 ## Technical background
 
