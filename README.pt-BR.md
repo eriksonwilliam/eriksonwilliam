@@ -26,6 +26,7 @@ Estes projetos públicos de referência exploram decisões de arquitetura e impl
 | [reference-architecture-node](https://github.com/eriksonwilliam/reference-architecture-node) | Arquitetura hexagonal com limites explícitos entre aplicação e infraestrutura | TypeScript · Node.js · Fastify |
 | [otel-observability](https://github.com/eriksonwilliam/otel-observability) | Instrumentação de API, traces e métricas operacionais | Python · FastAPI · OpenTelemetry |
 | [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Processamento de pedidos por eventos e adapters de broker | Go · Kafka |
+| [fraud-guard-demo](https://github.com/eriksonwilliam/fraud-guard-demo) (v1.0) | Antifraude explicável com regras versionadas, score com motivos, fila de revisão humana e contenção de conta simulada e reversível; dados fictícios, 229 testes, cobertura de 100% | Java 25 · Spring Boot |
 
 ## Experiência técnica
 
