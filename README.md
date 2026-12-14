@@ -24,8 +24,8 @@ These public reference projects explore architecture and implementation decision
 | [go-wallet-pix](https://github.com/eriksonwilliam/go-wallet-pix) | Wallet and Pix service with a double-entry ledger, idempotency, and a transactional outbox | Go · PostgreSQL |
 | [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) | RAG with hybrid retrieval, reranking, answer abstention, and PT/EN evaluation | Python · FastAPI |
 | [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Event-driven order processing with Kafka, a transactional outbox/inbox, replay, and a dead-letter queue | Go · Kafka |
-| [framework-benchmarks](https://github.com/eriksonwilliam/framework-benchmarks) | The same CRUD API across frameworks, measured for throughput, latency, and memory | Java · Go · Python · Node.js |
 | [mcp-credit-server](https://github.com/eriksonwilliam/mcp-credit-server) (v1.0) | MCP server for fictional credit data: read-only and simulation tools, token/rate-limit/allowlist containment, audit without values, reproducible build — v1.0, 818 tests | Java 25 · Spring Boot · Spring AI · MCP |
+| [fraud-guard-demo](https://github.com/eriksonwilliam/fraud-guard-demo) (v1.0) | Explainable antifraud with versioned rules, score with reasons, human review queue, and simulated, reversible account containment; fictional data only, 229 tests, 100% coverage | Java 25, Spring Boot |
 
 ## Technical background
 
