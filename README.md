@@ -20,6 +20,7 @@ These public reference projects explore architecture and implementation decision
 
 | Project | Engineering focus | Stack |
 |---|---|---|
+| [pix-automatico-demo](https://github.com/eriksonwilliam/pix-automatico-demo) ([v1.0.0](https://github.com/eriksonwilliam/pix-automatico-demo/releases/tag/v1.0.0)) | Educational Pix Automático (recurring Pix) demo with fictional data: consent, debit scheduling, idempotency, and reconciliation, with 315 tests and 100% coverage | Go |
 | [revolving-credit-modulith](https://github.com/eriksonwilliam/revolving-credit-modulith) (v1.0) | Revolving credit core as a modular monolith: ledger, billing, interest, and payments, with architecture tests enforcing module boundaries | Java · Spring Boot · PostgreSQL |
 | [go-wallet-pix](https://github.com/eriksonwilliam/go-wallet-pix) | Wallet and Pix service with a double-entry ledger, idempotency, and a transactional outbox | Go · PostgreSQL |
 | [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) | RAG with hybrid retrieval, reranking, answer abstention, and PT/EN evaluation | Python · FastAPI |
