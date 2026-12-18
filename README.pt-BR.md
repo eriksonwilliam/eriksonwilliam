@@ -21,6 +21,7 @@ Estes projetos públicos de referência exploram decisões de arquitetura e impl
 | Projeto | Foco de engenharia | Stack |
 |---|---|---|
 | [pix-automatico-demo](https://github.com/eriksonwilliam/pix-automatico-demo) ([v1.0.0](https://github.com/eriksonwilliam/pix-automatico-demo/releases/tag/v1.0.0)) | Demo educacional de Pix Automático com dados fictícios: consentimento, agenda de débitos, idempotência e conciliação, com 315 testes e cobertura de 100% | Go |
+| [conciliacao-pagamentos-demo](https://github.com/eriksonwilliam/conciliacao-pagamentos-demo) ([v1.0.0](https://github.com/eriksonwilliam/conciliacao-pagamentos-demo/releases/tag/v1.0.0)) | Demo educacional de conciliação de pagamentos com dados fictícios: importação, casamento, divergências, revisão e relatórios | Python · SQLite |
 | [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) | Pipeline de recuperação e geração com componentes substituíveis, modo offline e adapters para modelos locais | Python · FastAPI · Ollama |
 | [spring-boot-graalvm-native](https://github.com/eriksonwilliam/spring-boot-graalvm-native) | API REST com execução na JVM e opção de build de imagem nativa | Java · Spring Boot · GraalVM |
 | [quarkus-catalog](https://github.com/eriksonwilliam/quarkus-catalog) | API de catálogo de produtos para explorar o ecossistema Quarkus | Java · Quarkus |
