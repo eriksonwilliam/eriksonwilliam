@@ -30,6 +30,7 @@ These public reference projects explore architecture and implementation decision
 | [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Event-driven order processing with Kafka, a transactional outbox/inbox, replay, and a dead-letter queue | Go · Kafka |
 | [mcp-credit-server](https://github.com/eriksonwilliam/mcp-credit-server) (v1.0) | MCP server for fictional credit data: read-only and simulation tools, token/rate-limit/allowlist containment, audit without values, reproducible build — v1.0, 818 tests | Java 25 · Spring Boot · Spring AI · MCP |
 | [fraud-guard-demo](https://github.com/eriksonwilliam/fraud-guard-demo) (v1.0) | Explainable antifraud with versioned rules, score with reasons, human review queue, and simulated, reversible account containment; fictional data only, 229 tests, 100% coverage | Java 25, Spring Boot |
+| [pix-ledger-realtime-demo](https://github.com/eriksonwilliam/pix-ledger-realtime-demo) ([v1.0.0](https://github.com/eriksonwilliam/pix-ledger-realtime-demo/releases/tag/v1.0.0)) | Idempotency for simulated Pix events over an immutable ledger with a derived balance, real-time reconciliation, divergences surfaced without forcing the balance, and observability with safe logs; 68 tests and fictional data only, with no real integration | TypeScript |
 
 ## Technical background
 
