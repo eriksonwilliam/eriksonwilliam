@@ -31,6 +31,7 @@ Estes projetos públicos de referência exploram decisões de arquitetura e impl
 | [otel-observability](https://github.com/eriksonwilliam/otel-observability) | Instrumentação de API, traces e métricas operacionais | Python · FastAPI · OpenTelemetry |
 | [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) | Processamento de pedidos por eventos e adapters de broker | Go · Kafka |
 | [fraud-guard-demo](https://github.com/eriksonwilliam/fraud-guard-demo) (v1.0) | Antifraude explicável com regras versionadas, score com motivos, fila de revisão humana e contenção de conta simulada e reversível; dados fictícios, 229 testes, cobertura de 100% | Java 25 · Spring Boot |
+| [pix-ledger-realtime-demo](https://github.com/eriksonwilliam/pix-ledger-realtime-demo) ([v1.0.0](https://github.com/eriksonwilliam/pix-ledger-realtime-demo/releases/tag/v1.0.0)) | Idempotência de eventos Pix simulados sobre um ledger imutável com saldo derivado, conciliação em tempo real, divergências expostas sem forçar o saldo e observabilidade com logs seguros; 68 testes e apenas dados fictícios, sem integração real | TypeScript |
 
 ## Experiência técnica
 
